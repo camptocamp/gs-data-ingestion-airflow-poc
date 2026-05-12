@@ -1,5 +1,5 @@
 fastapi[standard]
 attrs
 python-dateutil
-GDAL==3.6.2
+GDAL==3.13.0
 ogr2vrt_simple
